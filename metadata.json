@@ -1,0 +1,7 @@
+{
+  "name": "ExpenseAI - Smart Receipt Analyzer",
+  "description": "A professional tool to extract structured data from receipts and invoices using Gemini's multimodal capabilities, featuring automated categorization and anomaly detection.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
